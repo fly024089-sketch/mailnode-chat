@@ -1,0 +1,33 @@
+# Build outputs
+dist/
+build/
+*.class
+*.jar
+*.apk
+*.aab
+*.dex
+
+# Signing keys — never commit
+*.keystore
+*.jks
+keystore.properties
+
+# Local app data / secrets
+.mailnode/
+mailnode.json
+data/
+*.local.properties
+local.properties
+
+# Runtimes downloaded for packaging
+runtime/
+jdk-*-jre/
+jre.zip
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
